@@ -1,0 +1,4 @@
+[submodule "emecho-garage"]
+	path = emecho-garage
+	url = https://github.com/emecho/garage-rn.git
+	branch = main
